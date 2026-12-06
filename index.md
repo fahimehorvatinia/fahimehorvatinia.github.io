@@ -56,7 +56,7 @@ sidebar: false
     </ul>
 </div>
 
-I'm a PhD student in Computer Engineering at Texas A&M University, advised by <a href="https://engineering.tamu.edu/electrical/profiles/peeples-joshua.html">Dr. Joshua Peeples</a>, and affiliated with the <a href="https://avll.tamu.edu/">Advanced Vision and Learning Lab (AVLL)</a>. I earned my Master's degree in Electrical Engineering from the University of Notre Dame in 2025 and my Bachelor's degree in Electrical Engineering from Amirkabir University of Technology in 2020.
+I'm a PhD student in Computer Engineering at Texas A&M University, advised by <a href="https://engineering.tamu.edu/electrical/profiles/peeples-joshua.html">Dr. Joshua Peeples</a>, and affiliated with the Advanced Vision and Learning Lab (AVLL). I earned my Master's degree in Electrical Engineering from the University of Notre Dame in 2025 and my Bachelor's degree in Electrical Engineering from Amirkabir University of Technology in 2020.
 
 ## Research Focus
 
@@ -160,7 +160,7 @@ TPEC 2027
 *2027*
 
 **Peer Reviewer**  
-NeurIPS 2026 Ethical Reviewer, LXAI-NeurIPS 2025, IEEE RA-L, ICRA 2026, ACC 2025, CCTA 2025
+NeurIPS 2026 Ethical Reviewer, LXAI-NeurIPS 2025, IEEE RA-L, ICRA 2026, ACC 2025, CCTA 2025, The Plant Phenome Journal, AI in AG conference 2027
 
 ## Student Mentoring
 
